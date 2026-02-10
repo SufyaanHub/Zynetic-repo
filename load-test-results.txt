@@ -1,0 +1,13 @@
+
+=== Load Test: Via Cloudflare Worker ===
+
+Loading test data...
+Loaded 2,683,705 meter records
+Loaded 2,289,875 vehicle records
+
+Sending 2,289,875 records in 4580 batches
+Batch size: 500 records
+Concurrent requests: 10
+
+Progress: 0.2% (10/4580 batches) - 32.2s elapsedProgress: 0.4% (20/4580 batches) - 64.6s elapsedRequest failed: fetch failed
+Progress: 0.7% (30/4580 batches) - 135.0s elapsed
