@@ -1,4 +1,4 @@
-import { Pool, neonConfig } from '@neondatabase/serverless';
+import { Pool, PoolClient, neonConfig } from '@neondatabase/serverless';
 import ws from 'ws';
 
 neonConfig.webSocketConstructor = ws;
@@ -11,7 +11,7 @@ export function getPool(): Pool {
       connectionString: process.env.DATABASE_URL,
       max: 20,
     });
-    _pool.on('connect', (client) => {
+    _pool.on('connect', (client: PoolClient) => {
       client.query('SET synchronous_commit = off');
     });
   }
